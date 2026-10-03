@@ -1,0 +1,9 @@
+# Raw client assets — never upload (12GB+)
+/Resource
+/public/work-raw
+/public/work-review
+/.next
+/README.md
+/FIGMA-IMPORT.md
+/figma-import-manifest.json
+/scripts
