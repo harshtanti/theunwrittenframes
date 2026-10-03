@@ -1,0 +1,28 @@
+{
+  "project": "The Unwritten Frames — Website to Figma",
+  "plugin": "html.to.design (Figma Community plugin — use its URL import mode)",
+  "baseUrl": "http://localhost:3000",
+  "note": "Keep 'npm run start' running in theunwrittenframes/ while importing. The plugin runs in your browser, so localhost works.",
+  "viewports": {
+    "desktop": { "width": 1440, "height": 900 },
+    "mobile": { "width": 390, "height": 844 }
+  },
+  "screens": [
+    { "name": "01-Home", "path": "/", "viewport": "desktop" },
+    { "name": "02-Real-Weddings-Index", "path": "/real-weddings", "viewport": "desktop" },
+    { "name": "03-Story-Anjana-Bharat", "path": "/real-weddings/anjana-bharat", "viewport": "desktop" },
+    { "name": "04-Story-Amrita-Lalit", "path": "/real-weddings/amrita-lalit", "viewport": "desktop" },
+    { "name": "05-Story-Krishna-Himanshu", "path": "/real-weddings/himanshu-krishna", "viewport": "desktop" },
+    { "name": "06-Story-Ganesh-Minakshi", "path": "/real-weddings/ganesh-minakshi", "viewport": "desktop" },
+    { "name": "07-Story-Sujata-Vipin", "path": "/real-weddings/sujata-vipin", "viewport": "desktop" },
+    { "name": "08-Story-Corbett-Prewedding", "path": "/real-weddings/corbett-prewedding", "viewport": "desktop" },
+    { "name": "09-Films", "path": "/films", "viewport": "desktop" },
+    { "name": "10-Portfolio", "path": "/portfolio", "viewport": "desktop" },
+    { "name": "11-About", "path": "/about-us", "viewport": "desktop" },
+    { "name": "12-Contact", "path": "/contact-us", "viewport": "desktop" },
+    { "name": "13-Testimonials", "path": "/testimonials", "viewport": "desktop" },
+    { "name": "14-Work-With-Us", "path": "/job", "viewport": "desktop" },
+    { "name": "15-Home-Mobile", "path": "/", "viewport": "mobile" },
+    { "name": "16-Story-Mobile", "path": "/real-weddings/anjana-bharat", "viewport": "mobile" }
+  ]
+}

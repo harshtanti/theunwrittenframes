@@ -1,0 +1,1 @@
+{"api":"1.0.0","editorType":["figma"],"id":"tuf-screens-v1","main":"code.js","name":"TUF Screens","networkAccess":{"allowedDomains":["http://localhost:3000"],"reasoning":"Load optimized site photography from the local dev server (npm run start) to place real images."}}

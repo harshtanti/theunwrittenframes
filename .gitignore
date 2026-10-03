@@ -13,6 +13,10 @@
 # testing
 /coverage
 
+# raw client assets — never commit (12GB+)
+/Resource
+/public/work-raw
+
 # next.js
 /.next/
 /out/

@@ -1,0 +1,120 @@
+{
+  "couples": {
+    "anjana-bharat": {
+      "cover": "/work/anjana-bharat/cover.webp",
+      "gallery": [
+        "/work/anjana-bharat/cover.webp",
+        "/work/anjana-bharat/g1.webp",
+        "/work/anjana-bharat/g2.webp",
+        "/work/anjana-bharat/g3.webp",
+        "/work/anjana-bharat/g4.webp",
+        "/work/anjana-bharat/g5.webp",
+        "/work/anjana-bharat/g6.webp",
+        "/work/anjana-bharat/g7.webp"
+      ]
+    },
+    "amrita-lalit": {
+      "cover": "/work/amrita-lalit/cover.webp",
+      "gallery": [
+        "/work/amrita-lalit/cover.webp",
+        "/work/amrita-lalit/g1.webp",
+        "/work/amrita-lalit/g2.webp",
+        "/work/amrita-lalit/g3.webp",
+        "/work/amrita-lalit/g4.webp",
+        "/work/amrita-lalit/g5.webp",
+        "/work/amrita-lalit/g6.webp",
+        "/work/amrita-lalit/g7.webp"
+      ]
+    },
+    "himanshu-krishna": {
+      "cover": "/work/himanshu-krishna/cover.webp",
+      "gallery": [
+        "/work/himanshu-krishna/cover.webp",
+        "/work/himanshu-krishna/g1.webp",
+        "/work/himanshu-krishna/g2.webp",
+        "/work/himanshu-krishna/g3.webp"
+      ]
+    },
+    "ganesh-minakshi": {
+      "cover": "/work/ganesh-minakshi/cover.webp",
+      "gallery": [
+        "/work/ganesh-minakshi/cover.webp",
+        "/work/ganesh-minakshi/g1.webp",
+        "/work/ganesh-minakshi/g2.webp",
+        "/work/ganesh-minakshi/g3.webp",
+        "/work/ganesh-minakshi/g4.webp",
+        "/work/ganesh-minakshi/g5.webp",
+        "/work/ganesh-minakshi/g6.webp"
+      ]
+    },
+    "sujata-vipin": {
+      "cover": "/work/sujata-vipin/cover.webp",
+      "gallery": [
+        "/work/sujata-vipin/cover.webp",
+        "/work/sujata-vipin/g1.webp",
+        "/work/sujata-vipin/g2.webp",
+        "/work/sujata-vipin/g3.webp",
+        "/work/sujata-vipin/g4.webp",
+        "/work/sujata-vipin/g5.webp",
+        "/work/sujata-vipin/g6.webp",
+        "/work/sujata-vipin/g7.webp"
+      ]
+    },
+    "corbett-prewedding": {
+      "cover": "/work/corbett-prewedding/cover.webp",
+      "gallery": [
+        "/work/corbett-prewedding/cover.webp",
+        "/work/corbett-prewedding/g1.webp",
+        "/work/corbett-prewedding/g2.webp",
+        "/work/corbett-prewedding/g3.webp",
+        "/work/corbett-prewedding/g4.webp",
+        "/work/corbett-prewedding/g5.webp",
+        "/work/corbett-prewedding/g6.webp",
+        "/work/corbett-prewedding/g7.webp"
+      ]
+    }
+  },
+  "films": {
+    "astha-amit-teaser": {
+      "poster": "/work/films/astha-amit-teaser-poster.jpg",
+      "preview": "/work/films/astha-amit-teaser-preview.mp4",
+      "tag": "Teaser"
+    },
+    "himanshu-krishna-film": {
+      "poster": "/work/films/himanshu-krishna-film-poster.jpg",
+      "preview": "/work/films/himanshu-krishna-film-preview.mp4",
+      "tag": "Feature Film"
+    },
+    "chinhit-preksha-film": {
+      "poster": "/work/films/chinhit-preksha-film-poster.jpg",
+      "preview": "/work/films/chinhit-preksha-film-preview.mp4",
+      "tag": "Wedding Film"
+    },
+    "ganesh-minakshi-film": {
+      "poster": "/work/films/ganesh-minakshi-film-poster.jpg",
+      "preview": "/work/films/ganesh-minakshi-film-preview.mp4",
+      "tag": "Feature Film"
+    },
+    "sujata-vipin-reel": {
+      "poster": "/work/films/sujata-vipin-reel-poster.jpg",
+      "preview": "/work/films/sujata-vipin-reel-preview.mp4",
+      "tag": "Teaser"
+    },
+    "mayur-khusboo-film": {
+      "poster": "/work/films/mayur-khusboo-film-poster.jpg",
+      "preview": "/work/films/mayur-khusboo-film-preview.mp4",
+      "tag": "Feature Film"
+    },
+    "rohit-anjali-film": {
+      "poster": "/work/films/rohit-anjali-film-poster.jpg",
+      "preview": "/work/films/rohit-anjali-film-preview.mp4",
+      "tag": "Sangeet"
+    }
+  },
+  "hero": "/work/hero.webp",
+  "manifesto": [
+    "/work/manifesto-1.webp",
+    "/work/manifesto-2.webp",
+    "/work/manifesto-3.webp"
+  ]
+}
